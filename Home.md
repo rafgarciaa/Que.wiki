@@ -1,4 +1,4 @@
-# Database Schema
+# Wait-why Database Schema
 
 ## `Users`
 | column name       | data type | details                   |
