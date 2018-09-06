@@ -22,7 +22,7 @@
 | `title`           | string      | not null                 |
 | `body`            | text/string | not null                 |
 | `author_id`       | integer     | not null, foreign key    |
-| `topic_id`        | integer     | not null, foreign key    |
+| `topic_id`        | integer     | foreign key    |
 | `created_at`      | datetime    | not null                 |
 | `updated_at`      | datetime    | not null                 |
 
