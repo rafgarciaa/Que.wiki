@@ -2,6 +2,6 @@
 
 + MVP list
 + [Schema](https://github.com/rafgarciaa/wait-why/wiki/Schema)
-+ Sample State
++ [Sample State](https://github.com/rafgarciaa/wait-why/wiki/Sample-State)
 + Frontend routes and components
 + Backend routes
