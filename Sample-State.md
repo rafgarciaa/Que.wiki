@@ -39,7 +39,7 @@
       },
       4: {
         id: 4,
-        name: "Existence"
+        name: "General"
       }
     }
 
@@ -57,6 +57,21 @@
         userId: 11,
       }
     },
+
+    comments: {
+      1: {
+        id: 1,
+        body: "hhgttg ftw!",
+        answerId: 5,
+        userId: 25
+      },
+      2: {
+        id: 2,
+        body: "His website is out there in the wild somewhere."
+        answerId: 6,
+        userId: 11
+      }
+    }
 
     users: {
       11: {
