@@ -14,6 +14,8 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
++ a user `has many` questions
++ a user `has many` answers
 
 ## `Questions`
 | column name       | data type   | details                  |
@@ -27,6 +29,9 @@
 
 + `author_id` references Users table
 + `topic_id` references Topics table
++ topic is optional for a question
++ a question `belongs to` a topic (defaults to general if none specified)
++ a question `belongs to` an author (users)
 
 ## `Topics`
 | column name       | data type   | details                   |
@@ -37,6 +42,7 @@
 | `updated_at`      | datetime    | not null                  |
 
 + not sure what to include here ?
++ a topic has many questions
 
 ## `Answers`
 | column name       | data type   | details                   |
@@ -50,6 +56,8 @@
 
 + `question_id` references Questions table
 + `user_id` references Users table
++ an answer `belongs to` a question
++ an answer `belongs to` a user
 
 ## `Comments`
 | column name         | data type   | details                   |
@@ -63,3 +71,5 @@
 
 + `answer_id` references Answers table
 + `user_id` references Users table
++ a comment `belongs to` a user
++ a comment `belongs to` an answer
