@@ -3,5 +3,5 @@
 + MVP list (under construction)
 + [Schema](https://github.com/rafgarciaa/wait-why/wiki/Schema)
 + [Sample State](https://github.com/rafgarciaa/wait-why/wiki/Sample-State)
-+ [Frontend routes](https://github.com/rafgarciaa/wait-why/wiki/Frontend-Routes)
-+ Backend routes (under construction)
++ [Frontend Routes](https://github.com/rafgarciaa/wait-why/wiki/Frontend-Routes)
++ [Backend Routes](https://github.com/rafgarciaa/wait-why/wiki/Backend-Routes)
