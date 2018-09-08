@@ -1,4 +1,4 @@
-# Wait-why Design Documents (name still tentative)
+# Que Design Documents
 
 + MVP list (under construction)
 + [Schema](https://github.com/rafgarciaa/wait-why/wiki/Schema)
