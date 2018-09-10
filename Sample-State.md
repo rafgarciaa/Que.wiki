@@ -39,7 +39,7 @@
       },
       4: {
         id: 4,
-        name: "General"
+        name: "Existential"
       }
     }
 
